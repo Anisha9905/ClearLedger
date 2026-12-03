@@ -1,39 +1,48 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
 
-# Virtual environments
-venv/
-.venv/
-env/
-.env/
-
-# Local environment variables and secrets
+# Environment secrets
 .env
 .env.*
+
+# Keep the example configuration
 !.env.example
 !.env.*.example
 
-# Test, coverage, and lint caches
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded and staged data
+uploads/
+staging/
+
+# Testing
 .pytest_cache/
 .coverage
 .coverage.*
 htmlcov/
+
+# Linting
 .ruff_cache/
 .mypy_cache/
 .tox/
 
-# Build and packaging output
+# Packaging and build output
 build/
 dist/
 *.egg-info/
 
-# Local databases and logs
-*.db
-*.sqlite
-*.sqlite3
+# Logs and local runtime artifacts
 *.log
+*.pid
 
 # Editor and operating-system files
 .idea/
